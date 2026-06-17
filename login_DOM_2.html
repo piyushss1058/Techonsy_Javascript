@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="user" placeholder="Enter username :" >       
+    <br> <br>
+    <input type = "password" name="" id="pass" placeholder="Enter password : ">
+
+    <button onclick="getData()">Login</button>
+
+    <h1 id="msg"></h1>
+
+    <script>
+
+        function getData()        // forms madhun javascript madhe value kashe ghyal
+         {
+            var msg = document.getElementById("msg")
+            var a = document.getElementById("user")
+            var b = document.getElementById("pass")
+
+            // console.log(a);
+            // console.log(a.value);
+
+            // console.log(b);
+            // console.log(b.value);
+                  
+            //msg.innerHTML="Login Successful"
+           // msg.innerHTML="HELLO "+a.value
+
+
+           if(a.value == "piyush" && b.value == "1234")
+           {
+                msg.innerHTML="Login Successful"
+           }
+           else
+           {
+                msg.innerHTML="Login Unsuccessful"
+           }
+        }
+    </script>
+</body>
+</html>

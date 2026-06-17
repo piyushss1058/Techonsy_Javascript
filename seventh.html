@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var bb = 10000
+       
+        var ch = Number(prompt("Enter your choice : \n1.Check Balance\n2.Withdraw\n3.Deposited\n4.Exit\n"))
+
+        switch(ch)
+        {
+            case 1:
+                document.write("<h1> Balance : " + bb + "</h1>")
+                break
+
+            case 2:
+                var w = Number(prompt("Enter withdrawn : "))
+                bb = bb - w
+                document.write("<h1> Withdrawn : " + bb + "</h1>")
+                document.write("<h1> Available Balance : " + bb + "</h1>")
+                break
+
+            case 3:
+                var d = Number(prompt("Enter deposited : "))
+                bb = bb + d
+                document.write("<h1> Deposited : " + bb + "</h1>")
+                document.write("<h1> Available Balance : " + bb + "</h1>")
+                break
+
+            case 4:
+                document.write("<h1>Thank you for choosing us!</h1>")
+                break
+
+            default:
+                document.write("<h1>Invalid choice</h1>")
+                document.write("<h1>Error</h1>")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="user" placeholder="Enter username :" >  
+    <br> <br>
+    <input type="password" name = "" id = "password" placeholder = "Enter password : ">
+    <br> <br>
+    <button onclick="clicked()">LOGIN</button>
+    <h1 id="msg"></h1>
+
+    <script>
+
+        var count = 0;
+
+        function clicked()
+        {
+            var user = document.getElementById("user").value
+            var pass = document.getElementById("password").value
+            var msg = document.getElementById("msg")
+
+            if(user == "piyush" && pass == "1234")
+            {
+                msg.innerHTML="Login Successful"
+                count = 0
+            }
+            else
+            {
+                count++
+
+                if(count < 3)
+                {
+                    msg.innerHTML="Wrong username or password...Chances left = " + (3 - count)
+                }
+                else
+                {
+                    msg.innerHTML="you entered wrong pass or username 3 times... Try again after 15 min"
+
+                    document.getElementById("user").disabled = true
+
+                    document.getElementById("user").disabled = true
+
+                    setTimeout(unlock, 15000)
+                }
+            }
+        }
+
+        function unlock()
+        {
+            count = 0;
+
+            document.getElementById("user").disabled = false;
+            document.getElementById("password").disabled = false;
+
+            document.getElementById("msg").innerHTML = "Now you can login again";
+        }
+        // var a = document.getElementById("user").value
+        // var b = document.getElementById("password").value
+        // var c = document.getElementById("msg")
+        
+        // function clicked()
+        // {
+        //     for(var i = 1; i <= 3; i++)
+        //     {
+        //         if(a == "admin" && b == "1234")
+        //         {
+        //             c.innerHTML="Login Successful"
+        //             break
+        //         }
+        //         else
+        //         {
+        //             c.innerHTML="Login Unsuccessful, Try Again"
+                   
+        //             function clicked()
+        //             {
+        //                 for(var i = 1; i <= 3; i++)
+        //                 {
+        //                     if(user == "admin" && pass == "1234")
+        //                     {
+        //                         c.innerHTML="Login Successful"
+        //                         break
+        //                     }
+        //                     else
+        //                     {
+        //                         c.innerHTML="Login Unsuccessful, Try Again"
+        //                     }
+        //                 }
+        //             }
+        //         }
+        //     }
+           
+        // }
+
+    </script>
+</body>
+</html>

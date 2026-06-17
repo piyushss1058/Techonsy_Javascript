@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // var pass = prompt("Enter password : ")
+
+        // var upper = /[A-Z]/.test(pass)
+        // var digit = /[0-9]/.test(pass)
+        // var specialchar = /[!@#$%^&*]/.test(pass)
+
+        // if(pass.length >= 8 && upper && digit && specialchar)
+        // {
+        //     console.log("Strong password");
+        // } 
+        // else
+        // {
+        //     console.log("Invalid password");
+        // }
+        
+        let password = prompt("Enter Password");
+
+        let upperCase = /[A-Z]/.test(password);
+        let digit = /[0-9]/.test(password);
+        let specialChar = /[!@#$%^&*]/.test(password);
+
+        (password.length >= 8 && upperCase && digit && specialChar) ? console.log("Strong Password") : console.log("Invalid Password");
+       
+    </script>
+</body>
+</html>

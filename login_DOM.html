@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Login Form</h1>
+
+    <input type="text" name = "" id = "user" placeholder = "Enter username : ">
+    <br><br>
+    <input type="password" name = "" id = "password" placeholder = "Enter password : ">
+    
+
+    <button onclick="getData()">Login</button>
+    <h1 id = "msg"></h1>
+     
+    <script>
+        function getData()
+        {
+            var a = document.getElementById("user")
+            var b = document.getElementById("password")
+            var c = document.getElementById("msg")
+
+            // console.log(a);
+            // console.log(a.value);
+            // console.log(b);
+            // console.log(b.value);
+            
+            
+            
+
+            if(a.value == "admin" && b.value == "1234")
+            {
+                // console.log("Login successful");
+
+                c.innerHTML = "Login Successful"
+            }
+            else
+            {
+                c.innerHTML = "Login Unsuccessful"
+            }
+            
+            
+        }
+    </script>
+</body>
+</html>
