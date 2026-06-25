@@ -1,0 +1,68 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="user" placeholder="Enter username : ">
+    <br><br>
+    <input type="password" name="" id="pass" placeholder="Enter password : ">
+    <br><br>
+    
+    <button onclick="getclick()">LOGIN</button>
+
+    <br><br>
+    <button onclick="getclick1()">Forget Password</button>
+    
+
+    <script src="log.js"></script>
+    
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+
+    <input type="text" id="user" placeholder="Enter username : ">
+    <br><br>
+
+    <input type="password" id="pass" placeholder="Enter password : ">
+    <br><br>
+    
+    <button onclick="getclick()">LOGIN</button>
+
+    <br><br>
+    <button onclick="getclick1()">Forget Password</button>
+
+    <br><br>
+
+    <!-- Phone section -->
+    <div id="phoneSection" style="display: none;">
+        <input type="text" id="phone" placeholder="Enter phone no : ">
+        <br><br>
+        <button onclick="getclick2()">Submit</button>
+    </div>
+
+    <br>
+
+    <!-- OTP section -->
+    <div id="otpSection" style="display: none;">
+        <input type="text" id="otp" placeholder="Enter OTP : ">
+        <br><br>
+        <button onclick="getclick3()">Verify OTP</button>
+        <p id="timerText"></p>
+    </div>
+
+    <script src="log.js"></script>
+</body>
+</html>

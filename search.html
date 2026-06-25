@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Amazon Lite</h1>
+
+    <input type="text" name="" id="searchbar" placeholder="Search here : ">
+
+    <div id="productContainer"></div>
+
+    <script>
+        let container = document.getElementById("productContainer")
+        let search = document.getElementById("searchbar")
+
+         let products = [{
+            pname : "watch",
+            cname : "titan",
+            price : 4000,
+            img : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmZ7cWfJFldg2VFPpX6XjMdBmr2HJXVyE_Gg&s"
+        },{
+            pname : "mobile",
+            cname : "samsung",
+            price : 40000,
+            img : "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ9EY9yvucmlQ61wI1HMZDNC0EH8bXjD6VYQS95stWve6r4euKf0hRPrL6YnwHPdBQr9_u-BmnwtbZEjcsePKv3J6SuYooCw2sHIY-3VX6LgEe9oQQkRuPSNBURlp0n0G5F_e-d5R8&usqp=CAc"
+        },{
+            pname : "laptop",
+            cname : "macbook",
+            price : 400000,
+            img : "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcShu2mJzYrAIsUCyKWXMVWI3mNVWDzH488YgV0tXsHzH3S4dEEIkpWR7gmU5aXFefi1k-WVOsl48xfsC2WC9g4U1Hkevo1rK_UymxCm1gmfWxrqv4KA6Z7RORU0BcSkxSTGFFEBjIEMtQ&usqp=CAc"
+        },{
+            pname : "airpods",
+            cname : "apple",
+            price : 4000000,
+            img : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZDsZyKFOwHSCCfjC-NdpONTpEpterNGg6mg&s"
+        }]
+
+        function display(list)
+        {
+            container.innerHTML=""
+
+            let div = document.createElement("div")
+            
+            list.forEach((product)=>{
+
+                div.innerHTML=`<img src=`${product.img}` alt=`` />
+                                <h3>${product.pname}</h3>
+                                <p>${product.cname}
+                                <p><strong>${product.price}</strong></p>
+                                <button onclick="">Buy Now`
+            })
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #text{
+            height: 200px;
+            width: 200px;
+        }
+
+        #b{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1>Text Converter</h1>
+
+    <textarea name="" id="text"></textarea>
+    <br><br>
+
+    <button id="b" onclick="convertUpper()">Uppercase Button</button>
+    <button id="b" onclick="convertLower()">Lowercase Button</button>
+    <button id="b" onclick="nocount()">Count</button>
+
+    <script>
+
+        let text1 = document.getElementById(text)
+
+        function convertUpper()
+        {
+            text.value = text.value.toUpperCase();
+        }
+
+        function convertLower()
+        {
+            text.value = text.value.toLowerCase();
+        }
+
+        function nocount()
+        {
+           text.value = text.value.split(" ").length
+        }
+    </script>
+</body>
+</html>
