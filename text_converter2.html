@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            text-align: center;
+        }
+        h1{
+            text-align: center;
+        }
+        button{
+            height: 50px;
+            width: 150px;
+            border: none;
+            background-color: aqua;
+            color: white;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Text Converter</h1>
+
+    <textarea type="text" id="content" rows="15" cols="60"></textarea>
+    <br><br>
+
+    <button onclick="getUpperCase()">Convert ToUppercase</button>
+    <button onclick="getLowercase()">Convert ToLowercase</button>
+    <button onclick="getCount()">Count Words</button>
+
+    <script>
+        let text1 = document.getElementById("content");
+
+        function getUpperCase()
+        {
+            // console.log(text1.value.toUpperCase());
+
+            text1.value=text1.value.toUpperCase();
+        }
+
+        function getLowercase()
+        {
+            // console.log(text1.value.toLowerCase());
+
+            text1.value=text1.value.toLowerCase();
+        }
+
+        function getCount()
+        {
+            text1.value = text1.value.split(" ").length
+        }
+    </script>
+</body>
+</html>

@@ -4,13 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <style>
+        .pc{
+            display: inline-block;
+        }
+    </style>
 </head>
 <body>
     <h1>Amazon Lite</h1>
 
     <input type="text" name="" id="searchbar" placeholder="Search here : ">
+    <br><br>
 
-    <div id="productContainer"></div>
+    <div class="pc" id="productContainer"></div>
 
     <script>
         let container = document.getElementById("productContainer")
@@ -36,23 +43,53 @@
             cname : "apple",
             price : 4000000,
             img : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZDsZyKFOwHSCCfjC-NdpONTpEpterNGg6mg&s"
+        },{
+            pname : "airpods",
+            cname : "apple",
+            price : 4000000,
+            img : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZDsZyKFOwHSCCfjC-NdpONTpEpterNGg6mg&s"
         }]
 
         function display(list)
         {
             container.innerHTML=""
 
-            let div = document.createElement("div")
+            
             
             list.forEach((product)=>{
 
-                div.innerHTML=`<img src=`${product.img}` alt=`` />
+                let div = document.createElement("div")
+
+                div.innerHTML=`<img src=${product.img}/>
                                 <h3>${product.pname}</h3>
-                                <p>${product.cname}
-                                <p><strong>${product.price}</strong></p>
+                                <h3${product.cname}</h3>
+                                <p><strong>$${product.price}</strong></p>
                                 <button onclick="">Buy Now`
-            })
+
+                                container.appendChild(div)
+            });
         }
+
+        document.addEventListener("input", ()=>{
+            // console.log(1);
+            // console.log(search.value);
+            
+            let searchval = search.value.toLowerCase();  //mobile
+
+            let filtered = products.filter((pr)=>{
+
+                // watch.include(wa)
+
+                return pr.pname.toLowerCase().includes(searchval)
+            })
+
+            // console.log(filtered);
+
+            display(filtered)
+            
+        })
+
+        display(products) // all 5 products gone
     </script>
 </body>
 </html>
